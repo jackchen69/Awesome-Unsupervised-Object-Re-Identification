@@ -1,21 +1,21 @@
 <a id="top"></a>
 
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Unsupervised Object Re-Identification Survey Banner"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/readme/header.svg" width="100%" alt="Unsupervised Object Re-Identification Survey Banner"/>
 
   <p>
     <a href="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/"><img src="https://img.shields.io/badge/Project_Page-GitHub.io-1F1A15?style=flat-square&logo=githubpages&logoColor=F6D77A" alt="Project Page"/></a>
     <a href="#citation"><img src="https://img.shields.io/badge/Manuscript-Survey_2026-8B2635?style=flat-square" alt="Paper"/></a>
-    <a href="fig/demo.mp4"><img src="https://img.shields.io/badge/Overview_Video-55s_MP4-3B9883?style=flat-square" alt="Video"/></a>
+    <a href="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/readme/demo.mp4"><img src="https://img.shields.io/badge/Overview_Video-55s_MP4-3B9883?style=flat-square" alt="Video"/></a>
     <a href="https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/stargazers"><img src="https://img.shields.io/github/stars/koen666/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=D98E2B" alt="GitHub Stars"/></a>
     <a href="https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/network/members"><img src="https://img.shields.io/github/forks/koen666/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=5A6577" alt="GitHub Forks"/></a>
     <a href="https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/commits/main"><img src="https://img.shields.io/github/last-commit/koen666/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=4B5563" alt="Last Commit"/></a>
   </p>
 
   <p>
-    <a href="fig/demo.mp4"><img src="fig/demo.gif" width="84%" alt="Animated overview of unsupervised object Re-ID"/></a>
+    <a href="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/readme/demo.mp4"><img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/readme/demo.gif" width="84%" alt="Animated overview of unsupervised object Re-ID"/></a>
     <br/>
-    <sub><a href="fig/demo.mp4">Overview video (55 s, MP4)</a></sub>
+    <sub><a href="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/readme/demo.mp4">Overview video (55 s, MP4)</a></sub>
   </p>
 
   <p>
@@ -38,7 +38,7 @@
 
 - **[2026-11]** Launched the [interactive project website](https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/) featuring searchable paper explorer, benchmark atlas, and visual-textual dual-centroid analysis.
 - **[2026-11]** Updated survey comparisons (12 representative Re-ID reviews) and expanded benchmark tables to **48 datasets** across person, vehicle, animal, and vessel domains.
-- **[2026-11]** Released the curated paper index and 55-second overview animation ([`fig/demo.mp4`](fig/demo.mp4)).
+- **[2026-11]** Released the curated paper index and 55-second overview animation ([MP4](https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/readme/demo.mp4)).
 
 ---
 
@@ -47,7 +47,7 @@
 **Object Re-Identification (Re-ID)** associates instances of the same underlying identity across non-overlapping camera views. While supervised Re-ID requires costly cross-camera manual labeling, **unsupervised Re-ID** learns discriminative representations directly from unlabeled target observations—either via **Unsupervised Domain Adaptation (UDA)** with an auxiliary labeled source dataset, or **purely Unsupervised Learning (USL)** without any source Re-ID labels.
 
 <p align="center">
-  <img src="assets/paper_figs/fig1_reid_process.png" width="92%" alt="Figure 1: Generic object Re-ID process from our survey"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig1_reid_process.png" width="92%" alt="Figure 1: Generic object Re-ID process from our survey"/>
   <br/>
   <sub><b>Figure 1 (from the survey).</b> The generic object Re-ID pipeline across persons, vehicles, animals, and vessels: heterogeneous visual or textual queries are encoded to retrieve matching identities from a cross-camera gallery.</sub>
 </p>
@@ -55,11 +55,11 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="bottom">
-      <img src="assets/paper_figs/fig3a_sup_vs_unsup.png" width="96%" alt="Supervised vs Unsupervised Re-ID"/>
+      <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig3a_sup_vs_unsup.png" width="96%" alt="Supervised vs Unsupervised Re-ID"/>
       <br/><sub><b>(a) Supervised vs. Unsupervised Learning.</b> Iterative clustering, pseudo-labeling, and representation optimization replace manual identity labels.</sub>
     </td>
     <td width="50%" align="center" valign="bottom">
-      <img src="assets/paper_figs/fig3b_uda_vs_usl.png" width="96%" alt="UDA vs USL settings"/>
+      <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig3b_uda_vs_usl.png" width="96%" alt="UDA vs USL settings"/>
       <br/><sub><b>(b) UDA vs. USL Assumptions.</b> UDA transfers knowledge from labeled source identities, whereas USL discovers identity structure solely from unlabeled target data.</sub>
     </td>
   </tr>
@@ -94,13 +94,13 @@ Existing Re-ID surveys primarily organize the literature around general person R
 We structure unsupervised object Re-ID into **five major research areas**—image-based, video-based, cross-modal, scenario-specific, and emerging animal/vessel tasks—followed by a cross-cutting analysis of **VLM-guided frameworks**.
 
 <p align="center">
-  <img src="assets/paper_figs/fig2_taxonomy_organization.png" width="96%" alt="Overall organization of the survey"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig2_taxonomy_organization.png" width="96%" alt="Overall organization of the survey"/>
   <br/>
   <sub><b>Figure 2 (from the survey).</b> Overall organization of the survey from problem formulation and technical foundations to task-specific mechanisms, emerging domains, and VLM-based frameworks.</sub>
 </p>
 
 <p align="center">
-  <img src="assets/paper_figs/fig4_timeline_milestones.png" width="96%" alt="Historical timeline of unsupervised object Re-ID"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig4_timeline_milestones.png" width="96%" alt="Historical timeline of unsupervised object Re-ID"/>
   <br/>
   <sub><b>Figure 3 (from the survey).</b> Representative milestones in unsupervised object Re-ID (2020–2026) across visual self-training, cross-modal/language guidance, and diverse scenarios and object categories.</sub>
 </p>
@@ -135,7 +135,7 @@ $$
 ### 2. Image-Based Unsupervised Re-ID (Person & Vehicle)
 
 <p align="center">
-  <img src="assets/paper_figs/fig5_uda_paradigms.png" width="90%" alt="Schematic comparison of three UDA paradigms"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig5_uda_paradigms.png" width="90%" alt="Schematic comparison of three UDA paradigms"/>
   <br/>
   <sub><b>Figure 4 (from the survey).</b> Schematic comparison of three mainstream unsupervised domain adaptation (UDA) paradigms: feature-level alignment, image-level style translation, and clustering-based self-training.</sub>
 </p>
@@ -316,7 +316,7 @@ $$
 ### 5. Scenario-Specific Unsupervised Re-ID
 
 <p align="center">
-  <img src="assets/paper_figs/fig6_challenging_scenarios.png" width="88%" alt="Scenario-specific Re-ID challenges"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig6_challenging_scenarios.png" width="88%" alt="Scenario-specific Re-ID challenges"/>
   <br/>
   <sub><b>Figure 5 (from the survey).</b> Challenging scenarios in unsupervised Re-ID—clothing changes, severe cross-resolution degradation, and dynamic group membership/layout shifts—where standard visual clustering becomes brittle.</sub>
 </p>
@@ -341,7 +341,7 @@ $$
 ### 6. Emerging Domains: Vessel & Animal Re-ID
 
 <p align="center">
-  <img src="assets/paper_figs/fig7_animal_vessel_cues.png" width="84%" alt="Subtle identity cues in animal and vessel Re-ID"/>
+  <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig7_animal_vessel_cues.png" width="84%" alt="Subtle identity cues in animal and vessel Re-ID"/>
   <br/>
   <sub><b>Figure 6 (from the survey).</b> Subtle identity cues in emerging Re-ID domains—deformable tiger stripes (ATRW), giant panda facial markings (iPanda-50), and vessel hull/superstructure geometry (CMShipReID)—under large viewpoint and posture variations.</sub>
 </p>
@@ -376,11 +376,11 @@ Purely visual unsupervised Re-ID operates in a closed loop where early camera st
 <table>
   <tr>
     <td width="46%" align="center" valign="middle">
-      <img src="assets/paper_figs/fig8_vlm_framework.png" width="98%" alt="Evolution from visual to VLM-based unsupervised Re-ID"/>
+      <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig8_vlm_framework.png" width="98%" alt="Evolution from visual to VLM-based unsupervised Re-ID"/>
       <br/><sub><b>Figure 7 (from the survey).</b> Transition from a closed-loop visual self-training pipeline to a VLM-guided multimodal clustering and optimization framework.</sub>
     </td>
     <td width="54%" align="center" valign="middle">
-      <img src="assets/paper_figs/fig9_dual_centroid.png" width="98%" alt="Visual-textual dual-centroid framework"/>
+      <img src="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/assets/figs/fig9_dual_centroid.png" width="98%" alt="Visual-textual dual-centroid framework"/>
       <br/><sub><b>Figure 8 (Section 6.4 of the survey).</b> Our illustrative <b>Visual-Textual Dual-Centroid</b> pipeline: visual <code>[CLS]</code> tokens pass through a 3-layer MLP into <code>"A photo of [CLS] person"</code> to build textual centroids alongside visual centroids under ClusterNCE.</sub>
     </td>
   </tr>

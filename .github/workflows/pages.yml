@@ -25,6 +25,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Prepare README media
+        run: |
+          mkdir -p docs/assets/readme
+          cp assets/header.svg fig/demo.gif fig/demo.mp4 docs/assets/readme/
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@v3
         with:
