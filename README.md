@@ -4,12 +4,18 @@
   <img src="assets/header.svg" width="100%" alt="Unsupervised Object Re-Identification Survey Banner"/>
 
   <p>
-    <a href="https://jackchen69.github.io/Awesome-Unsupervised-Object-Re-Identification/"><img src="https://img.shields.io/badge/Project_Page-GitHub.io-1F1A15?style=flat-square&logo=githubpages&logoColor=F6D77A" alt="Project Page"/></a>
+    <a href="https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/"><img src="https://img.shields.io/badge/Project_Page-GitHub.io-1F1A15?style=flat-square&logo=githubpages&logoColor=F6D77A" alt="Project Page"/></a>
     <a href="#citation"><img src="https://img.shields.io/badge/Manuscript-Survey_2026-8B2635?style=flat-square" alt="Paper"/></a>
     <a href="fig/demo.mp4"><img src="https://img.shields.io/badge/Overview_Video-55s_MP4-3B9883?style=flat-square" alt="Video"/></a>
-    <a href="https://github.com/jackchen69/Awesome-Unsupervised-Object-Re-Identification/stargazers"><img src="https://img.shields.io/github/stars/jackchen69/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=D98E2B" alt="GitHub Stars"/></a>
-    <a href="https://github.com/jackchen69/Awesome-Unsupervised-Object-Re-Identification/network/members"><img src="https://img.shields.io/github/forks/jackchen69/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=5A6577" alt="GitHub Forks"/></a>
-    <a href="https://github.com/jackchen69/Awesome-Unsupervised-Object-Re-Identification/commits/main"><img src="https://img.shields.io/github/last-commit/jackchen69/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=4B5563" alt="Last Commit"/></a>
+    <a href="https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/stargazers"><img src="https://img.shields.io/github/stars/koen666/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=D98E2B" alt="GitHub Stars"/></a>
+    <a href="https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/network/members"><img src="https://img.shields.io/github/forks/koen666/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=5A6577" alt="GitHub Forks"/></a>
+    <a href="https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/commits/main"><img src="https://img.shields.io/github/last-commit/koen666/Awesome-Unsupervised-Object-Re-Identification?style=flat-square&color=4B5563" alt="Last Commit"/></a>
+  </p>
+
+  <p>
+    <a href="fig/demo.mp4"><img src="fig/demo.gif" width="84%" alt="Animated overview of unsupervised object Re-ID"/></a>
+    <br/>
+    <sub><a href="fig/demo.mp4">Overview video (55 s, MP4)</a></sub>
   </p>
 
   <p>
@@ -18,7 +24,7 @@
     <a href="#taxonomy--milestones">Taxonomy</a> ·
     <a href="#curated-literature">Literature</a> ·
     <a href="#vlm-guided-unsupervised-re-id">VLM & Dual-Centroid</a> ·
-    <a href="#benchmarks--datasets">Datasets (48)</a> ·
+    <a href="#benchmarks--datasets">Datasets</a> ·
     <a href="#open-challenges">Open Problems</a> ·
     <a href="#citation">Citation</a>
   </p>
@@ -26,11 +32,11 @@
 
 ---
 
-> **Abstract.** Unsupervised object re-identification (Re-ID) reduces annotation costs across camera networks but relies on uncertain identity associations that self-training can inadvertently reinforce. Understanding how learning algorithms construct, verify, and stabilize surrogate supervision requires comparing mechanisms across tasks and object categories. This repository accompanies our survey **"Unsupervised Object Re-Identification: Recent Advances, Challenges, and Future Directions"**, providing a mechanism-oriented synthesis across **persons, vehicles, animals, and vessels**, alongside a dedicated analysis of **vision-language model (VLM)** paradigms, **48 public benchmarks**, and an **[interactive project page](https://jackchen69.github.io/Awesome-Unsupervised-Object-Re-Identification/)**.
+> **Abstract.** Unsupervised object re-identification (Re-ID) reduces annotation costs across camera networks but relies on uncertain identity associations that self-training can inadvertently reinforce. Understanding how learning algorithms construct, verify, and stabilize surrogate supervision requires comparing mechanisms across tasks and object categories. This repository accompanies our survey **"Unsupervised Object Re-Identification: Recent Advances, Challenges, and Future Directions"**, providing a mechanism-oriented synthesis across **persons, vehicles, animals, and vessels**, alongside a dedicated analysis of **vision-language model (VLM)** paradigms, **48 public benchmarks**, and an **[interactive project page](https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/)**.
 
 ## Updates
 
-- **[2026-11]** Launched the [interactive project website](https://jackchen69.github.io/Awesome-Unsupervised-Object-Re-Identification/) featuring searchable paper explorer, benchmark atlas, and visual-textual dual-centroid analysis.
+- **[2026-11]** Launched the [interactive project website](https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/) featuring searchable paper explorer, benchmark atlas, and visual-textual dual-centroid analysis.
 - **[2026-11]** Updated survey comparisons (12 representative Re-ID reviews) and expanded benchmark tables to **48 datasets** across person, vehicle, animal, and vessel domains.
 - **[2026-11]** Released the curated paper index and 55-second overview animation ([`fig/demo.mp4`](fig/demo.mp4)).
 
@@ -58,16 +64,6 @@
     </td>
   </tr>
 </table>
-
-<details>
-<summary><b>Watch 55-second animated overview</b> (click to expand)</summary>
-<br/>
-<div align="center">
-  <a href="fig/demo.mp4"><img src="fig/demo.gif" width="84%" alt="Animated overview of unsupervised object Re-ID"/></a>
-  <br/>
-  <sub>Click the preview above to open the full 1080p MP4 video (<a href="fig/demo.mp4"><code>fig/demo.mp4</code></a>).</sub>
-</div>
-</details>
 
 ---
 
@@ -113,7 +109,7 @@ We structure unsupervised object Re-ID into **five major research areas**—imag
 
 ## Curated Literature
 
-> **Tip:** Visit our **[Interactive Literature Explorer](https://jackchen69.github.io/Awesome-Unsupervised-Object-Re-Identification/#explorer)** on GitHub Pages to filter all papers instantaneously by task, supervision assumption (`UDA` / `USL`), object category, venue, or keyword.
+> **Tip:** Visit our **[Interactive Literature Explorer](https://koen666.github.io/Awesome-Unsupervised-Object-Re-Identification/#explorer)** on GitHub Pages to filter all papers instantaneously by task, supervision assumption (`UDA` / `USL`), object category, venue, or keyword.
 
 ### 1. Technical Foundations
 
@@ -499,7 +495,7 @@ If this survey, benchmark audit, or curated repository supports your research, p
   author  = {Luo, Jiachen and Collaborators},
   journal = {Manuscript submitted to ACM Computing Surveys},
   year    = {2026},
-  url     = {https://github.com/jackchen69/Awesome-Unsupervised-Object-Re-Identification}
+  url     = {https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification}
 }
 ```
 
@@ -507,12 +503,12 @@ If this survey, benchmark audit, or curated repository supports your research, p
 
 ## Contributing
 
-Contributions are welcome. To add a newly published unsupervised Re-ID paper, update a venue, or link an open-source implementation, please open an [Issue](https://github.com/jackchen69/Awesome-Unsupervised-Object-Re-Identification/issues) or submit a [Pull Request](https://github.com/jackchen69/Awesome-Unsupervised-Object-Re-Identification/pulls) with the paper title, venue, supervision assumptions (`UDA` / `USL` / auxiliary priors), and code URL.
+Contributions are welcome. To add a newly published unsupervised Re-ID paper, update a venue, or link an open-source implementation, please open an [Issue](https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/issues) or submit a [Pull Request](https://github.com/koen666/Awesome-Unsupervised-Object-Re-Identification/pulls) with the paper title, venue, supervision assumptions (`UDA` / `USL` / auxiliary priors), and code URL.
 
 <div align="center">
   <br/>
-  <a href="https://star-history.com/#jackchen69/Awesome-Unsupervised-Object-Re-Identification&Date">
-    <img src="https://api.star-history.com/svg?repos=jackchen69/Awesome-Unsupervised-Object-Re-Identification&type=Date" width="66%" alt="Star History Chart"/>
+  <a href="https://star-history.com/#koen666/Awesome-Unsupervised-Object-Re-Identification&Date">
+    <img src="https://api.star-history.com/svg?repos=koen666/Awesome-Unsupervised-Object-Re-Identification&type=Date" width="66%" alt="Star History Chart"/>
   </a>
   <br/><br/>
   <sub><a href="#top">Back to top ↑</a></sub>
